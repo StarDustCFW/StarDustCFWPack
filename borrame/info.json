@@ -1,9 +1,9 @@
 {
     "Atmosphere-NX_Atmosphere": {
-        "ver": "1.12.2",
+        "ver": "1.12.3",
         "prerelease": false,
-        "published_at": "2026-11-11T00:09:15Z",
-        "date": 1794367176
+        "published_at": "2026-12-11T02:54:15Z",
+        "date": 1796959656
     },
     "HamletDuFromage_aio-switch-updater": {
         "ver": "2.23.3",
@@ -24,10 +24,10 @@
         "date": 1764689153
     },
     "ITotalJustice_sphaira": {
-        "ver": "1.1.2",
+        "ver": "1.1.3",
         "prerelease": false,
-        "published_at": "2026-12-03T14:10:55Z",
-        "date": 1796369825
+        "published_at": "2026-12-11T00:27:01Z",
+        "date": 1796959658
     },
     "tomvita_EdiZon-SE": {
         "ver": "3.8.37a",
