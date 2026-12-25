@@ -60,10 +60,10 @@
         "date": 1794782203
     },
     "impeeza_sys-patch": {
-        "ver": "v1.6.3.0",
+        "ver": "v1.6.3.1",
         "prerelease": false,
-        "published_at": "2026-10-19T05:33:41Z",
-        "date": 1792413139
+        "published_at": "2026-12-25T20:37:13Z",
+        "date": 1798238123
     },
     "ndeadly_MissionControl": {
         "ver": "v0.16.2",
