@@ -145,9 +145,9 @@
     },
     "ppkantorski_Ultrahand-Overlay": {
         "ver": "v2.7.0",
-        "prerelease": true,
+        "prerelease": false,
         "published_at": "2026-12-29T10:23:09Z",
-        "date": 1798555422
+        "date": 1798638671
     },
     "CaramelDunes_prodinfo_gen": {
         "ver": "v1.1.0",
